@@ -36,7 +36,7 @@
 <header class="wrap nav">
   <a class="brand" href="./" aria-label="Awning Studio home"><svg aria-hidden="true"><use href="#mark"/></svg><b>Awning Studio</b></a>
   <nav class="links" aria-label="Main"><a href="index.html#work">What you get</a><a href="index.html#styles">Styles</a><a href="index.html#process">How it works</a><a href="index.html#pricing">Get a quote</a><a href="index.html#faq">FAQ</a><a href="team.html">Team</a></nav>
-  <a class="btn sm" href="index.html#pricing">Get a quote</a>
+  <a class="btn sm" href="quote.html">Get your quote</a>
 </header>
 
 <main>
@@ -55,8 +55,8 @@
     <ol>
       <li><div><b>You send your times</b><span>Fill in the form and press Send. Your email app opens with everything filled in, ready to go.</span></div></li>
       <li><div><b>We confirm one</b><span>We reply within one business day by call, text or email, whichever you picked, to lock in a time.</span></div></li>
-      <li><div><b>We meet</b><span>By phone, video or in person. We walk through your free concept, note any changes and learn what you need.</span></div></li>
-      <li><div><b>You get a quote</b><span>Most websites fall between $100 and $2,500. We give you an exact price and talk through payment options that fit your budget.</span></div></li>
+      <li><div><b>We meet</b><span>Usually over Zoom, or by phone. In-person meetings are limited and may move to a call. We walk through your free concept, note any changes and learn what you need.</span></div></li>
+      <li><div><b>You get a quote</b><span>Your survey gives you an estimate. On the call we confirm the exact price and talk through payment options that fit your budget.</span></div></li>
       <li><div><b>You decide</b><span>If you say yes, we build it and you approve everything before it goes live. If not, no hard feelings.</span></div></li>
     </ol>
   </div>
@@ -67,6 +67,7 @@
     <form class="pbody" id="book" novalidate>
       <h2>Your details</h2>
       <p class="sub">Fields marked * are required.</p>
+      <p class="qnote" id="qnote" hidden>Your estimated quote: <b></b>. We'll include it and your survey answers in your email, and confirm the final price on our call. <a href="quote.html">Change answers</a></p>
       <div class="row2">
         <label class="fld"><span>Your name *</span><input name="name" autocomplete="name" required></label>
         <label class="fld"><span>Business name *</span><input name="business" autocomplete="organization" required></label>
@@ -79,10 +80,11 @@
 
       <fieldset class="fset"><legend>How should we meet?</legend>
         <div class="chips">
-          <label><input type="radio" name="meet" value="Phone call" checked><span>Phone call</span></label>
-          <label><input type="radio" name="meet" value="Video call"><span>Video call</span></label>
-          <label><input type="radio" name="meet" value="In person"><span>In person</span></label>
+          <label><input type="radio" name="meet" value="Zoom call" checked><span>Zoom call (preferred)</span></label>
+          <label><input type="radio" name="meet" value="Phone call"><span>Phone call</span></label>
+          <label><input type="radio" name="meet" value="In person (if available)"><span>In person</span></label>
         </div>
+        <p class="fhint">In-person times are limited. If you pick in person, we may suggest a Zoom or phone call instead.</p>
       </fieldset>
 
       <fieldset class="fset"><legend>Times that work *</legend>
@@ -115,7 +117,7 @@
       <div><a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg><b>Awning Studio</b></a><p>Simple, beautiful websites for Denver's local businesses.</p></div>
       <div><h4>Studio</h4><ul><li>Denver, Colorado</li><li><a href="mailto:hello@awningstudio.online">hello@awningstudio.online</a></li></ul></div>
       <div><h4>Explore</h4><ul><li><a href="index.html#work">What you get</a></li><li><a href="index.html#styles">Styles</a></li><li><a href="index.html#process">How it works</a></li><li><a href="team.html">Meet the team</a></li></ul></div>
-      <div><h4>Pricing</h4><ul><li><a href="index.html#pricing">Get a quote</a></li><li><a href="interested.html">I'm interested</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
+      <div><h4>Pricing</h4><ul><li><a href="index.html#pricing">Get a quote</a></li><li><a href="quote.html">I'm interested</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
     </div>
     <div class="fine"><span>© 2026 Awning Studio</span><span>Denver, Colorado</span></div>
   </div>
@@ -124,6 +126,8 @@
 // Turn the form into a pre-filled email to the studio. Nothing is sent or booked automatically.
 (function(){
   var f=document.getElementById('book'),err=document.getElementById('ferr');
+  var quote=null;try{quote=JSON.parse(sessionStorage.getItem('awningQuote'))}catch(e){}
+  if(quote&&quote.estimate){var qn=document.getElementById('qnote');qn.hidden=false;qn.querySelector('b').textContent='$'+quote.estimate.toLocaleString('en-US')}
   var today=new Date();today.setMinutes(today.getMinutes()-today.getTimezoneOffset());
   f.querySelectorAll('input[type=date]').forEach(function(d){d.min=today.toISOString().slice(0,10)});
   var nice=function(v){if(!v)return'';var p=v.split('-');return new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})};
@@ -142,6 +146,7 @@
     if(v('where'))lines.push('Where to find us: '+v('where'));
     lines.push('Meeting: '+f.elements.meet.value,'Best way to confirm: '+f.elements.confirm.value,'','Times that work:');
     lines=lines.concat(times);
+    if(quote){lines.push('','Estimated quote from the survey: $'+quote.estimate.toLocaleString('en-US'),'My answers:');quote.answers.forEach(function(x){lines.push('  - '+x)})}
     if(v('notes'))lines.push('','Notes: '+v('notes'));
     lines.push('','Thanks!');
     location.href='mailto:hello@awningstudio.online?subject='+encodeURIComponent("I'm interested: "+v('business'))+'&body='+encodeURIComponent(lines.join('\n'));

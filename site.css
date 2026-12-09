@@ -376,8 +376,37 @@ footer a:hover{color:var(--paper)}
 .chips label:hover span{box-shadow:inset 0 0 0 1px var(--ink)}
 .chips input:checked+span{background:var(--ink);color:var(--paper);box-shadow:none}
 .chips input:focus-visible+span{outline:2px solid var(--terra);outline-offset:2px}
+.qnote{background:var(--sand);border-radius:10px;padding:12px 14px;font-size:14.5px;line-height:1.5;margin:-6px 0 20px}
+.qnote b{font-weight:600}
+.qnote a{border-bottom:1px solid currentColor}
+.fhint{color:var(--mute);font-size:13.5px;line-height:1.45;margin-top:10px}
 .ferr{color:var(--terra);font-size:14px;min-height:20px;margin:-4px 0 10px}
 .bform .pnote{margin-top:16px;line-height:1.5}
 @media (min-width:1061px){.bform{position:sticky;top:24px}}
 @media (max-width:1060px){.book{grid-template-columns:1fr}}
 @media (max-width:560px){.slot{grid-template-columns:1fr 1fr}.slot b{grid-column:1/-1}.row2{grid-template-columns:1fr}.bform .pbody{padding:24px 22px 30px}}
+
+/* Quote survey */
+.quiz{padding-top:clamp(30px,4.5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(40px,7vw,110px);align-items:start;padding-bottom:clamp(90px,11vw,150px)}
+.quiz form{border-top:1px solid var(--line)}
+.qq{border:0;border-bottom:1px solid var(--line);padding:28px 0 30px;margin:0}
+.qq legend{display:flex;gap:18px;align-items:baseline;padding:0;margin-bottom:14px}
+.qq .qn{font:400 34px/1 var(--serif);color:var(--terra);min-width:44px}
+.qq .qt{font:400 clamp(24px,2vw,30px)/1.15 var(--serif)}
+.qhelp{color:var(--mute);font-size:15px;margin:0 0 16px 62px;max-width:560px}
+.qq .chips{margin-left:62px}
+.qq.miss .qt{color:var(--terra)}
+.qq.miss .chips span{box-shadow:inset 0 0 0 1px var(--terra)}
+.quiz form .ferr{margin:22px 0 10px}
+.qcard{position:sticky;top:24px}
+.qprog{font-size:15px;color:var(--body);margin:18px 0 12px}
+.qprog b{font:400 44px/1 var(--serif);color:var(--ink);margin-right:4px}
+.qbar{height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin-bottom:16px}
+.qbar i{display:block;height:100%;width:0;background:var(--terra);transition:width .3s}
+#qlines li{justify-content:space-between;gap:16px;padding:8px 0;font-size:14.5px}
+.qcard .price{font-size:clamp(84px,7vw,112px);margin:12px 0 6px}
+.qcard .per{margin-bottom:18px}
+#qlines li b{font-weight:500;white-space:nowrap}
+#qlines li.cap{color:var(--mute)}
+@media (max-width:1060px){.quiz{grid-template-columns:1fr}.qcard{position:static}}
+@media (max-width:560px){.qhelp,.qq .chips{margin-left:0}}
