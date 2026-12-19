@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+<!-- One unit of a running Greek key, for borders. Repeats horizontally. -->
+<path d="M0 22.5H24M1.5 22.5V1.5H19.5V15H8.5V8.5H13.5" fill="none" stroke="#1f4ea3" stroke-width="2.2" stroke-linecap="square"/>
+</svg>

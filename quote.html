@@ -9,162 +9,151 @@
 <meta property="og:description" content="Answer 10 quick questions and get an estimated quote for your new website.">
 <meta property="og:url" content="https://awningstudio.online/quote.html">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1e2b33">
+<meta name="theme-color" content="#f5f0e9">
 <link rel="canonical" href="https://awningstudio.online/quote.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Besley:wght@600;700&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="font.css">
 <link rel="stylesheet" href="site.css">
+<script src="menu.js" defer></script>
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="3" fill="#1e2b33"/><rect x="8" y="7.6" width="24" height="2.4" fill="#f6f5f1"/><path d="M9 10H13.4L11 20H5z" fill="#8fa8c2"/><path d="M5 20a3 3 0 0 0 6 0z" fill="#8fa8c2"/><path d="M13.4 10H17.8L17 20H11z" fill="#f6f5f1"/><path d="M11 20a3 3 0 0 0 6 0z" fill="#f6f5f1"/><path d="M17.8 10H22.2L23 20H17z" fill="#8fa8c2"/><path d="M17 20a3 3 0 0 0 6 0z" fill="#8fa8c2"/><path d="M22.2 10H26.6L29 20H23z" fill="#f6f5f1"/><path d="M23 20a3 3 0 0 0 6 0z" fill="#f6f5f1"/><path d="M26.6 10H31L35 20H29z" fill="#8fa8c2"/><path d="M29 20a3 3 0 0 0 6 0z" fill="#8fa8c2"/><path d="M9 24.5V32M31 24.5V32M6 32.5h28" stroke="#8fa8c2" stroke-opacity=".6" stroke-width="1.4" stroke-linecap="square" fill="none"/></symbol>
-  <symbol id="arr" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></symbol>
-  <symbol id="chk" viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 5"/></symbol>
-</svg>
-
-<header class="wrap nav">
-  <a class="brand" href="./" aria-label="Awning Studio home"><svg aria-hidden="true"><use href="#mark"/></svg>Awning Studio</a>
-  <nav class="links" aria-label="Main"><a href="index.html#work">What you get</a><a href="index.html#styles">Styles</a><a href="index.html#process">How it works</a><a href="index.html#pricing">Get a quote</a><a href="index.html#faq">FAQ</a><a href="team.html">Team</a></nav>
-  <a class="btn sm line" href="interested.html">Book a time</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <nav data-ts-menu aria-label="Main">
+    <a href="./" rel="home"><img class="mark" src="favicon.svg" alt=""><img class="word" src="awning-studio.svg" width="1174" height="250" alt="Awning Studio"></a>
+    <a href="index.html#process">How it works</a>
+    <a href="index.html#styles">Styles</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="team.html">Team</a>
+  </nav>
 </header>
 
-<main>
-<section class="sheet sage">
-  <div class="wrap">
-    <div class="sheet-head"><span>Website estimate</span><span class="serial">No. 0004</span></div>
-    <div class="sheet-body form-grid">
-      <div>
-        <h1>Ten questions. One quote.</h1>
-        <p class="lede">Tell us about the website you have in mind. It takes about two minutes, and you'll see an estimated price as soon as you finish. We confirm the final number with you on a quick call.</p>
-        <form id="quiz" novalidate>
+<main class="page" id="main">
+  <div class="page-head">
+    <h1>Ten questions. One quote.</h1>
+    <p class="lede">Tell us about the website you have in mind. It takes about two minutes, and you’ll see an estimated price as soon as you finish. We confirm the final number with you on a quick call.</p>
+  </div>
+  <div class="split">
+    <form id="quiz" novalidate>
       <fieldset class="qq" data-q="pages">
-        <legend><span class="qn">01</span><span class="qt">How many pages do you need?</span></legend>
+        <legend>How many pages do you need?</legend>
         <p class="qhelp">A one-page site holds the essentials. More pages give room for menus, services, galleries and more.</p>
         <div class="opts">
-          <label class="opt"><input type="radio" name="pages" value="0"><span class="box"></span><span class="ol">1 page</span></label>
-          <label class="opt"><input type="radio" name="pages" value="1"><span class="box"></span><span class="ol">2–4 pages</span></label>
-          <label class="opt"><input type="radio" name="pages" value="2"><span class="box"></span><span class="ol">5–8 pages</span></label>
-          <label class="opt"><input type="radio" name="pages" value="3"><span class="box"></span><span class="ol">9 or more</span></label>
+          <label class="opt"><input type="radio" name="pages" value="0"><span class="ol">1 page</span></label>
+          <label class="opt"><input type="radio" name="pages" value="1"><span class="ol">2–4 pages</span></label>
+          <label class="opt"><input type="radio" name="pages" value="2"><span class="ol">5–8 pages</span></label>
+          <label class="opt"><input type="radio" name="pages" value="3"><span class="ol">9 or more</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="design">
-        <legend><span class="qn">02</span><span class="qt">How custom should the design be?</span></legend>
+        <legend>How custom should the design be?</legend>
         <p class="qhelp">Every site starts from one of our three styles. We can use it as is, shape it around your brand, or design from scratch.</p>
         <div class="opts">
-          <label class="opt"><input type="radio" name="design" value="0"><span class="box"></span><span class="ol">One of your styles, as is</span></label>
-          <label class="opt"><input type="radio" name="design" value="1"><span class="box"></span><span class="ol">A style, customized to my brand</span></label>
-          <label class="opt"><input type="radio" name="design" value="2"><span class="box"></span><span class="ol">Fully custom design</span></label>
+          <label class="opt"><input type="radio" name="design" value="0"><span class="ol">One of your styles, as is</span></label>
+          <label class="opt"><input type="radio" name="design" value="1"><span class="ol">A style, customized to my brand</span></label>
+          <label class="opt"><input type="radio" name="design" value="2"><span class="ol">Fully custom design</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="traffic">
-        <legend><span class="qn">03</span><span class="qt">How many visitors do you expect each month?</span></legend>
+        <legend>How many visitors do you expect each month?</legend>
         <p class="qhelp">A rough guess is fine. Busier sites get extra speed and reliability work.</p>
         <div class="opts">
-          <label class="opt"><input type="radio" name="traffic" value="0"><span class="box"></span><span class="ol">Under 500</span></label>
-          <label class="opt"><input type="radio" name="traffic" value="1"><span class="box"></span><span class="ol">500–2,000</span></label>
-          <label class="opt"><input type="radio" name="traffic" value="2"><span class="box"></span><span class="ol">2,000–10,000</span></label>
-          <label class="opt"><input type="radio" name="traffic" value="3"><span class="box"></span><span class="ol">10,000 or more</span></label>
+          <label class="opt"><input type="radio" name="traffic" value="0"><span class="ol">Under 500</span></label>
+          <label class="opt"><input type="radio" name="traffic" value="1"><span class="ol">500–2,000</span></label>
+          <label class="opt"><input type="radio" name="traffic" value="2"><span class="ol">2,000–10,000</span></label>
+          <label class="opt"><input type="radio" name="traffic" value="3"><span class="ol">10,000 or more</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="booking">
-        <legend><span class="qn">04</span><span class="qt">How do customers book or order?</span></legend>
+        <legend>How do customers book or order?</legend>
         <div class="opts">
-          <label class="opt"><input type="radio" name="booking" value="0"><span class="box"></span><span class="ol">They call or walk in</span></label>
-          <label class="opt"><input type="radio" name="booking" value="1"><span class="box"></span><span class="ol">I use Booksy, Toast, Square or similar</span></label>
-          <label class="opt"><input type="radio" name="booking" value="2"><span class="box"></span><span class="ol">I need a booking request form</span></label>
+          <label class="opt"><input type="radio" name="booking" value="0"><span class="ol">They call or walk in</span></label>
+          <label class="opt"><input type="radio" name="booking" value="1"><span class="ol">I use Booksy, Toast, Square or similar</span></label>
+          <label class="opt"><input type="radio" name="booking" value="2"><span class="ol">I need a booking request form</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="menu">
-        <legend><span class="qn">05</span><span class="qt">Do you need a menu, price list or services list?</span></legend>
+        <legend>Do you need a menu, price list or services list?</legend>
         <div class="opts">
-          <label class="opt"><input type="radio" name="menu" value="0"><span class="box"></span><span class="ol">No</span></label>
-          <label class="opt"><input type="radio" name="menu" value="1"><span class="box"></span><span class="ol">A short list</span></label>
-          <label class="opt"><input type="radio" name="menu" value="2"><span class="box"></span><span class="ol">A full menu or price list</span></label>
-          <label class="opt"><input type="radio" name="menu" value="3"><span class="box"></span><span class="ol">Yes, and I change it often</span></label>
+          <label class="opt"><input type="radio" name="menu" value="0"><span class="ol">No</span></label>
+          <label class="opt"><input type="radio" name="menu" value="1"><span class="ol">A short list</span></label>
+          <label class="opt"><input type="radio" name="menu" value="2"><span class="ol">A full menu or price list</span></label>
+          <label class="opt"><input type="radio" name="menu" value="3"><span class="ol">Yes, and I change it often</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="gallery">
-        <legend><span class="qn">06</span><span class="qt">Do you want a photo gallery?</span></legend>
+        <legend>Do you want a photo gallery?</legend>
         <div class="opts">
-          <label class="opt"><input type="radio" name="gallery" value="0"><span class="box"></span><span class="ol">No gallery</span></label>
-          <label class="opt"><input type="radio" name="gallery" value="1"><span class="box"></span><span class="ol">Small, up to 12 photos</span></label>
-          <label class="opt"><input type="radio" name="gallery" value="2"><span class="box"></span><span class="ol">Large gallery</span></label>
+          <label class="opt"><input type="radio" name="gallery" value="0"><span class="ol">No gallery</span></label>
+          <label class="opt"><input type="radio" name="gallery" value="1"><span class="ol">Small, up to 12 photos</span></label>
+          <label class="opt"><input type="radio" name="gallery" value="2"><span class="ol">Large gallery</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="writing">
-        <legend><span class="qn">07</span><span class="qt">Who writes the words on the site?</span></legend>
+        <legend>Who writes the words on the site?</legend>
         <div class="opts">
-          <label class="opt"><input type="radio" name="writing" value="0"><span class="box"></span><span class="ol">I'll send my own text</span></label>
-          <label class="opt"><input type="radio" name="writing" value="1"><span class="box"></span><span class="ol">You write it from my info and reviews</span></label>
+          <label class="opt"><input type="radio" name="writing" value="0"><span class="ol">I’ll send my own text</span></label>
+          <label class="opt"><input type="radio" name="writing" value="1"><span class="ol">You write it from my info and reviews</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="logo">
-        <legend><span class="qn">08</span><span class="qt">Do you have a logo?</span></legend>
+        <legend>Do you have a logo?</legend>
         <div class="opts">
-          <label class="opt"><input type="radio" name="logo" value="0"><span class="box"></span><span class="ol">Yes</span></label>
-          <label class="opt"><input type="radio" name="logo" value="1"><span class="box"></span><span class="ol">No, a simple name-style logo is fine</span></label>
-          <label class="opt"><input type="radio" name="logo" value="2"><span class="box"></span><span class="ol">I'd like you to design one</span></label>
+          <label class="opt"><input type="radio" name="logo" value="0"><span class="ol">Yes</span></label>
+          <label class="opt"><input type="radio" name="logo" value="1"><span class="ol">No, a simple name-style logo is fine</span></label>
+          <label class="opt"><input type="radio" name="logo" value="2"><span class="ol">I’d like you to design one</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="extras">
-        <legend><span class="qn">09</span><span class="qt">Which extras would you like?</span></legend>
+        <legend>Which extras would you like?</legend>
         <p class="qhelp">Pick any that apply, or none.</p>
         <div class="opts">
-          <label class="opt"><input type="checkbox" name="extras" value="0"><span class="box"></span><span class="ol">Contact form</span></label>
-          <label class="opt"><input type="checkbox" name="extras" value="1"><span class="box"></span><span class="ol">Google reviews section</span></label>
-          <label class="opt"><input type="checkbox" name="extras" value="2"><span class="box"></span><span class="ol">Blog or news</span></label>
-          <label class="opt"><input type="checkbox" name="extras" value="3"><span class="box"></span><span class="ol">A second language</span></label>
-          <label class="opt"><input type="checkbox" name="extras" value="4"><span class="box"></span><span class="ol">Online store</span></label>
-          <label class="opt"><input type="checkbox" name="extras-none" value="none"><span class="box"></span><span class="ol">None</span></label>
+          <label class="opt"><input type="checkbox" name="extras" value="0"><span class="ol">Contact form</span></label>
+          <label class="opt"><input type="checkbox" name="extras" value="1"><span class="ol">Google reviews section</span></label>
+          <label class="opt"><input type="checkbox" name="extras" value="2"><span class="ol">Blog or news</span></label>
+          <label class="opt"><input type="checkbox" name="extras" value="3"><span class="ol">A second language</span></label>
+          <label class="opt"><input type="checkbox" name="extras" value="4"><span class="ol">Online store</span></label>
+          <label class="opt"><input type="checkbox" name="extras-none" value="none"><span class="ol">None</span></label>
         </div>
       </fieldset>
       <fieldset class="qq" data-q="timeline">
-        <legend><span class="qn">10</span><span class="qt">When do you need it?</span></legend>
+        <legend>When do you need it?</legend>
         <div class="opts">
-          <label class="opt"><input type="radio" name="timeline" value="0"><span class="box"></span><span class="ol">I'm flexible, 2–3 weeks is fine</span></label>
-          <label class="opt"><input type="radio" name="timeline" value="1"><span class="box"></span><span class="ol">Within about a week</span></label>
-          <label class="opt"><input type="radio" name="timeline" value="2"><span class="box"></span><span class="ol">Rush, in 2–3 days</span></label>
+          <label class="opt"><input type="radio" name="timeline" value="0"><span class="ol">I’m flexible, 2–3 weeks is fine</span></label>
+          <label class="opt"><input type="radio" name="timeline" value="1"><span class="ol">Within about a week</span></label>
+          <label class="opt"><input type="radio" name="timeline" value="2"><span class="ol">Rush, in 2–3 days</span></label>
         </div>
       </fieldset>
       <p class="ferr" id="qerr" role="alert"></p>
-      <button class="btn" type="submit">See my quote <svg class="ic" aria-hidden="true"><use href="#arr"/></svg></button>
+      <button class="ts-button" type="submit">See my quote</button>
     </form>
-      </div>
 
-      <aside class="ticket" aria-live="polite">
-        <div class="slip">
-          <div class="sheet-head"><span id="qk">Your quote</span><span>Estimate</span></div>
-          <div id="qpending">
-            <div class="tallybox" id="qtally" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <p class="per"><b class="fill" id="qcount">0</b> of 10 answered. Answer all ten questions to see your estimated price.</p>
-          </div>
-          <div id="qresult" hidden>
-            <div class="total"><span class="flabel">Total</span><span class="big-fill" id="qprice">$0</span></div>
-            <p class="per">Estimated, one-time · confirmed on our call</p>
-            <ul class="lines" id="qlines"></ul>
-            <a class="btn full" id="qbook" href="interested.html">Book a time to go over it <svg class="ic" aria-hidden="true"><use href="#arr"/></svg></a>
-            <p class="pnote">Payment options are available. Nothing is charged until you say yes.</p>
-          </div>
+    <aside class="ticket" aria-live="polite">
+      <div class="slip">
+        <div class="slip-head"><span id="qk">Your quote</span><span>Estimate</span></div>
+        <div id="qpending">
+          <div class="tallybox" id="qtally" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="per"><b id="qcount">0</b> of 10 answered. Answer all ten questions to see your estimated price.</p>
         </div>
-      </aside>
-    </div>
+        <div id="qresult" hidden>
+          <div class="total"><span>Total</span><span class="big-fill" id="qprice">$0</span></div>
+          <p class="per">Estimated, one-time · confirmed on our call</p>
+          <ul class="lines" id="qlines"></ul>
+          <a class="ts-button full" id="qbook" href="interested.html">Book a time to go over it</a>
+          <p class="pnote">Payment options are available. Nothing is charged until you say yes.</p>
+        </div>
+      </div>
+    </aside>
   </div>
-</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="fgr">
-      <div><a class="brand" href="./"><svg aria-hidden="true"><use href="index.html#mark"/></svg>Awning Studio</a><p>Simple, beautiful websites for Denver's local businesses.</p></div>
-      <div><h4>Studio</h4><ul><li>Denver, Colorado</li><li><a href="mailto:hello@awningstudio.online">hello@awningstudio.online</a></li></ul></div>
-      <div><h4>Explore</h4><ul><li><a href="index.html#work">What you get</a></li><li><a href="index.html#styles">Styles</a></li><li><a href="index.html#process">How it works</a></li><li><a href="team.html">Meet the team</a></li></ul></div>
-      <div><h4>Pricing</h4><ul><li><a href="index.html#pricing">Get a quote</a></li><li><a href="quote.html">I'm interested</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
-    </div>
-    <div class="fine"><span>© 2026 Awning Studio</span><span>Denver, Colorado</span></div>
-  </div>
+<footer class="foot">
+  <div><a class="home" href="./"><img src="logo.svg" width="1500" height="300" alt="Awning Studio"></a><p>Simple, beautiful websites for Denver’s local businesses.</p></div>
+  <div><h2>Studio</h2><ul><li>Denver, Colorado</li><li><a href="mailto:hello@awningstudio.online">hello@awningstudio.online</a></li></ul></div>
+  <div><h2>Explore</h2><ul><li><a href="index.html#process">How it works</a></li><li><a href="index.html#styles">Styles</a></li><li><a href="team.html">Meet the team</a></li></ul></div>
+  <div><h2>Pricing</h2><ul><li><a href="index.html#pricing">Pricing</a></li><li><a href="quote.html">Get your quote</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
+  <p class="fine"><span>© 2026 Awning Studio</span><span>Denver, Colorado</span></p>
 </footer>
 
 <script>

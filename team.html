@@ -9,81 +9,62 @@
 <meta property="og:description" content="The people behind Awning Studio: websites for Denver's local businesses.">
 <meta property="og:url" content="https://awningstudio.online/team.html">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1e2b33">
+<meta name="theme-color" content="#f5f0e9">
 <link rel="canonical" href="https://awningstudio.online/team.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Besley:wght@600;700&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="font.css">
 <link rel="stylesheet" href="site.css">
+<script src="menu.js" defer></script>
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="3" fill="#1e2b33"/><rect x="8" y="7.6" width="24" height="2.4" fill="#f6f5f1"/><path d="M9 10H13.4L11 20H5z" fill="#8fa8c2"/><path d="M5 20a3 3 0 0 0 6 0z" fill="#8fa8c2"/><path d="M13.4 10H17.8L17 20H11z" fill="#f6f5f1"/><path d="M11 20a3 3 0 0 0 6 0z" fill="#f6f5f1"/><path d="M17.8 10H22.2L23 20H17z" fill="#8fa8c2"/><path d="M17 20a3 3 0 0 0 6 0z" fill="#8fa8c2"/><path d="M22.2 10H26.6L29 20H23z" fill="#f6f5f1"/><path d="M23 20a3 3 0 0 0 6 0z" fill="#f6f5f1"/><path d="M26.6 10H31L35 20H29z" fill="#8fa8c2"/><path d="M29 20a3 3 0 0 0 6 0z" fill="#8fa8c2"/><path d="M9 24.5V32M31 24.5V32M6 32.5h28" stroke="#8fa8c2" stroke-opacity=".6" stroke-width="1.4" stroke-linecap="square" fill="none"/></symbol>
-  <symbol id="arr" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></symbol>
-  <symbol id="chk" viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 5"/></symbol>
-  <symbol id="ext" viewBox="0 0 16 16"><path d="M5 11l6-6M6 5h5v5"/></symbol>
-</svg>
-
-<header class="wrap nav">
-  <a class="brand" href="./" aria-label="Awning Studio home"><svg aria-hidden="true"><use href="#mark"/></svg>Awning Studio</a>
-  <nav class="links" aria-label="Main"><a href="index.html#work">What you get</a><a href="index.html#styles">Styles</a><a href="index.html#process">How it works</a><a href="index.html#pricing">Get a quote</a><a href="index.html#faq">FAQ</a><a href="team.html" aria-current="page">Team</a></nav>
-  <a class="btn sm" href="quote.html">I'm interested</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <nav data-ts-menu aria-label="Main">
+    <a href="./" rel="home"><img class="mark" src="favicon.svg" alt=""><img class="word" src="awning-studio.svg" width="1174" height="250" alt="Awning Studio"></a>
+    <a href="index.html#process">How it works</a>
+    <a href="index.html#styles">Styles</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="team.html" aria-current="page">Team</a>
+  </nav>
 </header>
 
-<main>
-<section class="sec wrap" style="padding-bottom:clamp(72px,9vw,120px)">
-  <div class="team-top">
+<main class="page" id="main">
+  <div class="page-head">
     <h1>Meet the team.</h1>
-    <p class="lede">We're a small studio building websites for Denver's local businesses. These are the people you'll be working with.</p>
+    <p class="lede">We’re a small studio building websites for Denver’s local businesses. These are the people you’ll be working with.</p>
   </div>
-
-  <div class="tgrid" aria-label="Team members">
-    <!-- To add a LinkedIn link, copy a LinkedIn row from another member. To add a photo, put FILE.jpg next to this page and use <figure class="mphoto"><img src="FILE.jpg" alt="Photo of NAME"></figure> -->
+  <div class="tgrid">
+    <!-- To add a photo, put FILE.jpg next to this page and use <img src="FILE.jpg" alt="Photo of NAME"> inside the figure. -->
     <article class="member">
       <figure class="mphoto"><img src="finn-wells.jpg" alt="Photo of Finn Wells" style="object-position:38% 40%"></figure>
       <h2>Finn Wells</h2>
-      <div class="rows"><div class="row"><span>Role</span><span class="fill">CEO</span></div><div class="row"><span>LinkedIn</span><a class="fill" href="https://www.linkedin.com/in/finnwells08" target="_blank" rel="noopener">View profile <svg class="ic" aria-hidden="true"><use href="#ext"/></svg></a></div></div>
+      <p class="role">CEO</p>
+      <p><a href="https://www.linkedin.com/in/finnwells08" target="_blank" rel="noopener">LinkedIn<span class="vh"> profile for Finn Wells (opens in a new tab)</span></a></p>
     </article>
+
     <article class="member">
       <figure class="mphoto"><img src="luke-maune.jpg" alt="Photo of Luke Maune" style="object-position:50% 30%"></figure>
       <h2>Luke Maune</h2>
-      <div class="rows"><div class="row"><span>Role</span><span class="fill">Customer Service</span></div><div class="row"><span>LinkedIn</span><a class="fill" href="https://www.linkedin.com/in/luke-maune-9aa177396" target="_blank" rel="noopener">View profile <svg class="ic" aria-hidden="true"><use href="#ext"/></svg></a></div></div>
+      <p class="role">Customer Service</p>
+      <p><a href="https://www.linkedin.com/in/luke-maune-9aa177396" target="_blank" rel="noopener">LinkedIn<span class="vh"> profile for Luke Maune (opens in a new tab)</span></a></p>
     </article>
     <article class="member">
-      <figure class="mphoto empty"><svg aria-hidden="true"><use href="#mark"/></svg><span>Photo coming soon</span></figure>
+      <figure class="mphoto empty"><span>Photo coming soon</span></figure>
       <h2>Gage Bergman</h2>
-      <div class="rows"><div class="row"><span>Role</span><span class="fill">IT</span></div></div>
+      <p class="role">IT</p>
+      
     </article>
   </div>
-</section>
 </main>
 
-<section class="sheet slate cta">
-  <div class="wrap">
-    <div class="sheet-head"><span>Customer copy</span><span class="serial">No. 0006</span></div>
-    <div class="sheet-body">
-      <h2>Let's put up your awning.</h2>
-      <div>
-        <p class="lede">Tap I'm interested, answer ten quick questions and get an estimated quote in about two minutes. Then we'll meet to confirm it and go over payment options.</p>
-        <a class="btn" href="quote.html">I'm interested <svg class="ic" aria-hidden="true"><use href="#arr"/></svg></a><br>
-        <a class="mail" href="mailto:hello@awningstudio.online">hello@awningstudio.online</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="fgr">
-      <div><a class="brand" href="./"><svg aria-hidden="true"><use href="index.html#mark"/></svg>Awning Studio</a><p>Simple, beautiful websites for Denver's local businesses.</p></div>
-      <div><h4>Studio</h4><ul><li>Denver, Colorado</li><li><a href="mailto:hello@awningstudio.online">hello@awningstudio.online</a></li></ul></div>
-      <div><h4>Explore</h4><ul><li><a href="index.html#work">What you get</a></li><li><a href="index.html#styles">Styles</a></li><li><a href="index.html#process">How it works</a></li><li><a href="team.html">Meet the team</a></li></ul></div>
-      <div><h4>Pricing</h4><ul><li><a href="index.html#pricing">Get a quote</a></li><li><a href="quote.html">I'm interested</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
-    </div>
-    <div class="fine"><span>© 2026 Awning Studio</span><span>Denver, Colorado</span></div>
-  </div>
+<footer class="foot">
+  <div><a class="home" href="./"><img src="logo.svg" width="1500" height="300" alt="Awning Studio"></a><p>Simple, beautiful websites for Denver’s local businesses.</p></div>
+  <div><h2>Studio</h2><ul><li>Denver, Colorado</li><li><a href="mailto:hello@awningstudio.online">hello@awningstudio.online</a></li></ul></div>
+  <div><h2>Explore</h2><ul><li><a href="index.html#process">How it works</a></li><li><a href="index.html#styles">Styles</a></li><li><a href="team.html">Meet the team</a></li></ul></div>
+  <div><h2>Pricing</h2><ul><li><a href="index.html#pricing">Pricing</a></li><li><a href="quote.html">Get your quote</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
+  <p class="fine"><span>© 2026 Awning Studio</span><span>Denver, Colorado</span></p>
 </footer>
+
 </body>
 </html>
