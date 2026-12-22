@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
-<!-- A hand-painted blue-and-white tile, drawn for Awning Studio. Repeats edge to edge: the corners meet as a second flower. -->
+<!-- A hand-painted blue, white and pink tile, drawn for Awning Studio. Repeats edge to edge: the corners meet as a second flower. -->
 <defs>
 <filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
 <path id="p" d="M60 58C53 47 53 33 60 21C67 33 67 47 60 58Z"/>
@@ -12,7 +12,7 @@
 <g fill="#1f4ea3">
 <use href="#p"/><use href="#p" transform="rotate(90 60 60)"/><use href="#p" transform="rotate(180 60 60)"/><use href="#p" transform="rotate(270 60 60)"/>
 </g>
-<g fill="#5b87cf" opacity=".9">
+<g fill="#ee8fb3">
 <use href="#s" transform="rotate(45 60 60)"/><use href="#s" transform="rotate(135 60 60)"/><use href="#s" transform="rotate(225 60 60)"/><use href="#s" transform="rotate(315 60 60)"/>
 </g>
 <g fill="#1f4ea3" opacity=".85">
@@ -29,7 +29,7 @@
 </g>
 <circle cx="60" cy="60" r="8.5" fill="#fbf8f1" stroke="#1f4ea3" stroke-width="2.6"/>
 <circle cx="60" cy="60" r="3.2" fill="#1f4ea3"/>
-<g fill="#5b87cf" opacity=".75"><circle cx="0" cy="0" r="7"/><circle cx="120" cy="0" r="7"/><circle cx="0" cy="120" r="7"/><circle cx="120" cy="120" r="7"/></g>
+<g fill="#ee8fb3" opacity=".9"><circle cx="0" cy="0" r="7"/><circle cx="120" cy="0" r="7"/><circle cx="0" cy="120" r="7"/><circle cx="120" cy="120" r="7"/></g>
 </g>
 <rect x=".5" y=".5" width="119" height="119" fill="none" stroke="#1f4ea3" stroke-opacity=".18"/>
 </svg>

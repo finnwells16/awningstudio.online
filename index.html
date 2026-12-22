@@ -27,6 +27,7 @@
 <link rel="preload" href="marcellus.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <script src="menu.js" defer></script>
+<script src="alive.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#t">Skip to content</a>
@@ -34,11 +35,26 @@
 <main>
 <section class="hero" aria-labelledby="t">
   <div class="stage">
-    <picture class="scene">
-      <source media="(max-width: 1099px)" srcset="hero-tall-s.webp 700w, hero-tall.webp 1200w" sizes="min(100vw, 83vh)" width="1200" height="1152">
-      <img src="hero-wide.webp" srcset="hero-wide-s.webp 1440w, hero-wide.webp 2400w" sizes="100vw" width="2400" height="1350" fetchpriority="high" decoding="async"
-        alt="A whitewashed plaster wall with a gold sun relief and an arched window looking out over Oia, Santorini, at sunset">
-    </picture>
+    <div class="scene">
+      <div class="set">
+        <div class="view" aria-hidden="true">
+          <img src="oia.webp" srcset="oia-s.webp 620w, oia.webp 1108w" sizes="(max-width: 1099px) min(45vw, 37vh), 27vw" width="1108" height="1333" fetchpriority="high" alt="">
+          <canvas></canvas>
+          <svg viewBox="0 0 1108 1333">
+            <g class="flock"><g transform="translate(0 0) scale(1)" style="--f:0s"><g class="bird"><path class="wing" d="M0 0C-6-9-14-10-22-5C-14-7-7-4 0 2C7-4 14-7 22-5C14-10 6-9 0 0Z"/></g></g><g transform="translate(-52 20) scale(0.86)" style="--f:-0.35s"><g class="bird"><path class="wing" d="M0 0C-6-9-14-10-22-5C-14-7-7-4 0 2C7-4 14-7 22-5C14-10 6-9 0 0Z"/></g></g><g transform="translate(-88 -12) scale(0.8)" style="--f:-0.7s"><g class="bird"><path class="wing" d="M0 0C-6-9-14-10-22-5C-14-7-7-4 0 2C7-4 14-7 22-5C14-10 6-9 0 0Z"/></g></g><g transform="translate(-128 30) scale(0.72)" style="--f:-0.2s"><g class="bird"><path class="wing" d="M0 0C-6-9-14-10-22-5C-14-7-7-4 0 2C7-4 14-7 22-5C14-10 6-9 0 0Z"/></g></g><g transform="translate(44 -26) scale(0.76)" style="--f:-0.5s"><g class="bird"><path class="wing" d="M0 0C-6-9-14-10-22-5C-14-7-7-4 0 2C7-4 14-7 22-5C14-10 6-9 0 0Z"/></g></g></g>
+            <g class="icarus"><g class="glide"><path class="arm far" d="M17-5C18-24 12-47-9-72C-11-66-13-63-13-59C-18-60-20-56-19-51C-25-51-26-46-24-41C-29-40-29-35-27-31C-31-29-30-24-27-21C-29-18-27-14-22-12C-22-8-15-4-4-3Z"/><circle cx="30" cy="-6.6" r="5.8"/><path d="M26-3C22-8 17-8 12-7C4-6-4-4-12-1C-20 1-27 1-35 1L-51-3L-53 0L-36 7C-28 8-21 8-15 8C-21 12-27 15-33 16L-46 24L-45 27L-30 22C-19 19-9 14-3 9C7 9 17 6 22 3L27 0Z"/><path class="arm" d="M17-5C18-24 12-47-9-72C-11-66-13-63-13-59C-18-60-20-56-19-51C-25-51-26-46-24-41C-29-40-29-35-27-31C-31-29-30-24-27-21C-29-18-27-14-22-12C-22-8-15-4-4-3Z"/></g></g>
+            <g class="mill" transform="translate(391.4 451.2) scale(37 91)"><g transform="translate(-0.08)"><path class="turn" d="M0.966 0.259L-0.966 -0.259M-0.259 0.966L0.259 -0.966"/><path class="turn root" d="M0.193 0.052L-0.193 -0.052M-0.052 0.193L0.052 -0.193"/></g><g transform="translate(0.01)"><path class="turn" d="M0.707 0.707L-0.707 -0.707M-0.707 0.707L0.707 -0.707"/><path class="turn root" d="M0.141 0.141L-0.141 -0.141M-0.141 0.141L0.141 -0.141"/></g><g transform="translate(0.1)"><path class="turn" d="M0.259 0.966L-0.259 -0.966M-0.966 0.259L0.966 -0.259"/><path class="turn root" d="M0.052 0.193L-0.052 -0.193M-0.193 0.052L0.193 -0.052"/></g></g>
+            <g class="mill big" transform="translate(856.2 227.5) scale(32.5 170)"><g transform="translate(-0.18)"><path class="turn" d="M0.259 0.966L-0.259 -0.966"/><path class="turn root" d="M0.052 0.193L-0.052 -0.193"/></g><g transform="translate(0.22)"><path class="turn" d="M-0.259 0.966L0.259 -0.966"/><path class="turn root" d="M-0.052 0.193L0.052 -0.193"/></g><g transform="translate(0)"><path class="turn" d="M0.966 0.259L-0.966 -0.259M0.707 0.707L-0.707 -0.707M-0.707 0.707L0.707 -0.707M-0.966 0.259L0.966 -0.259"/><path class="turn root" d="M0.193 0.052L-0.193 -0.052M0.141 0.141L-0.141 -0.141M-0.141 0.141L0.141 -0.141M-0.193 0.052L0.193 -0.052"/></g></g>
+          </svg>
+        </div>
+        <picture>
+          <source media="(max-width: 1099px)" srcset="hero-tall-s.webp 700w, hero-tall.webp 1200w" sizes="min(100vw, 83vh)" width="1200" height="1152">
+          <img src="hero-wide.webp" srcset="hero-wide-s.webp 1440w, hero-wide.webp 2400w" sizes="100vw" width="2400" height="1350" fetchpriority="high" decoding="async"
+            alt="A whitewashed plaster wall with a gold sun relief and an arched window looking out over Oia, Santorini, at sunset">
+        </picture>
+        <div class="sun" aria-hidden="true"><img src="sun.webp" width="720" height="720" alt=""><canvas></canvas></div>
+      </div>
+    </div>
     <nav class="menu" data-ts-menu aria-label="Main">
       <a href="./" rel="home"><img class="mark" src="favicon.svg" alt="Awning Studio home"></a>
       <a href="#process">How it works</a>
@@ -48,7 +64,7 @@
       <a href="team.html">Team</a>
     </nav>
     <div class="copy">
-      <h1 id="t" tabindex="-1"><img class="name" src="awning-studio.svg" width="1174" height="250" alt="Awning Studio"><span class="offer">A website as good as your reviews.</span></h1>
+      <h1 id="t" tabindex="-1"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="awning-studio-ink.svg" type="image/svg+xml"><img class="name" src="awning-studio.svg" width="1174" height="250" alt="Awning Studio"></picture><span class="offer">A website as good as your reviews.</span></h1>
       <div class="under">
         <p class="context">We design simple websites for Denver’s restaurants, barbers, salons, auto shops and contractors. You see a free concept of your own site before you pay anything.</p>
         <div class="action">
@@ -106,7 +122,7 @@
 </section>
 
 <section class="check" aria-labelledby="h-gap">
-  <span class="key" aria-hidden="true"></span>
+  <span class="key live" aria-hidden="true"></span>
   <h2 id="h-gap">Some of Denver’s best-loved businesses still don’t have a website.</h2>
   <dl>
     <div><dt>Local businesses we checked in one Denver ZIP code</dt><dd><small>About</small> 45</dd></div>
@@ -144,7 +160,7 @@
     <h2 id="h-styles">Choose your style</h2>
     <p class="lede"><b>Three starting points. One that’s yours.</b> Every site starts from one of three looks, then gets shaped around your business, your photos and your words.</p>
   </div>
-  <div class="lens-col">
+  <div class="lens-col live">
     <div class="lenses" role="tablist" aria-label="Sample styles">
       <button type="button" role="tab" id="b-ed" aria-controls="s-ed" aria-selected="true"><img src="https://images.unsplash.com/photo-1536520002442-39764a41e987?auto=format&fit=crop&w=420&h=190&q=70" alt=""><span><b>Editorial</b><small>Kingfisher Barbershop</small></span></button>
       <button type="button" role="tab" id="b-cm" aria-controls="s-cm" aria-selected="false" tabindex="-1"><img src="https://images.unsplash.com/photo-1771340012319-0b4fca008b54?auto=format&fit=crop&w=420&h=190&q=70" alt=""><span><b>Clean modern</b><small>Northline Auto Care</small></span></button>
@@ -217,6 +233,7 @@
 <section class="steps" id="process" aria-labelledby="h-steps">
   <h2 id="h-steps">Four steps to your new front door.</h2>
   <p class="lede">No tech to learn and nothing to pay up front. You decide after you’ve seen your concept, and nothing is booked or charged until you say yes.</p>
+  <div class="sky live" aria-hidden="true"><i class="cloud"></i><i class="cloud"></i><picture><source media="(prefers-reduced-motion: no-preference)" srcset="sun-turning.svg" type="image/svg+xml"><img src="favicon.svg" width="100" height="100" alt=""></picture></div>
   <ol>
     <li><h3>We make a concept</h3><p>Using what’s already public, like your name, hours, services and reviews, we design a first version of your site. Free, whether or not you buy.</p></li>
     <li><h3>You tap “I’m interested”</h3><p>Answer ten quick questions about size, features and design, and get an estimated quote on the spot. Then pick a few times to meet.</p></li>
@@ -234,7 +251,8 @@
   </div>
 </section>
 
-<section class="price" id="pricing" aria-labelledby="h-price">
+<section class="price live" id="pricing" aria-labelledby="h-price">
+  <div class="stars" aria-hidden="true"></div>
   <h2 id="h-price">Priced for your business.</h2>
   <div class="amt">
     <strong class="range"><span>$100</span><span class="dash">–</span><span>$2,500</span></strong>
@@ -281,6 +299,7 @@
 </section>
 
 <section class="close" aria-labelledby="h-close">
+  <div class="petals live" aria-hidden="true"><i style="--x:92%;--s:1.1;--d:0s;--w:17s;--h:#d6306f"></i><i style="--x:78%;--s:0.8;--d:-5s;--w:21s;--h:#ef6a9e"></i><i style="--x:97%;--s:0.7;--d:-9s;--w:19s;--h:#c4255f"></i><i style="--x:66%;--s:0.95;--d:-13s;--w:24s;--h:#f08db2"></i><i style="--x:86%;--s:0.6;--d:-3s;--w:22s;--h:#e24c86"></i><i style="--x:58%;--s:0.7;--d:-17s;--w:26s;--h:#d6306f"></i><i style="--x:72%;--s:1.2;--d:-11s;--w:18s;--h:#f3a0bf"></i><i style="--x:90%;--s:0.9;--d:-15s;--w:23s;--h:#e24c86"></i><i style="--x:48%;--s:0.6;--d:-7s;--w:27s;--h:#ef6a9e"></i><i style="--x:82%;--s:0.75;--d:-19s;--w:20s;--h:#c4255f"></i></div>
   <figure class="stairs"><img loading="lazy" decoding="async" src="church.webp" width="480" height="639" alt="White steps climbing to a blue-domed church in Santorini, with pink bougainvillea, at sunset"></figure>
   <h2 id="h-close">Let’s put up your awning.</h2>
   <p>Tap I’m interested, answer ten quick questions and get an estimated quote in about two minutes. Then we’ll meet to confirm it and go over payment options.</p>
@@ -293,12 +312,13 @@
 </main>
 
 <footer class="foot">
-  <span class="key" aria-hidden="true"></span>
+  <span class="key live" aria-hidden="true"></span>
   <div><a class="home" href="./"><img src="logo.svg" width="1500" height="300" alt="Awning Studio"></a><p>Simple, beautiful websites for Denver’s local businesses.</p></div>
   <div><h2>Studio</h2><ul><li>Denver, Colorado</li><li><a href="mailto:hello@awningstudio.online">hello@awningstudio.online</a></li></ul></div>
   <div><h2>Explore</h2><ul><li><a href="#process">How it works</a></li><li><a href="#styles">Styles</a></li><li><a href="team.html">Meet the team</a></li></ul></div>
   <div><h2>Pricing</h2><ul><li><a href="#pricing">Pricing</a></li><li><a href="quote.html">Get your quote</a></li><li><a href="#faq">FAQ</a></li></ul></div>
   <p class="fine"><span>© 2026 Awning Studio</span><span>Most photos via Unsplash. Sample designs show made-up businesses.</span></p>
+  <div class="dusk live" aria-hidden="true"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="sun-turning.svg" type="image/svg+xml"><img src="favicon.svg" width="100" height="100" alt=""></picture></div>
 </footer>
 
 <script>
@@ -339,6 +359,7 @@
     if(e.intersectionRatio>=.3)e.target.classList.add('seen');
   })},{threshold:[0,.3]});
   screens.forEach(function(s){io.observe(s)});
+  document.querySelectorAll('.live').forEach(function(s){io.observe(s)});
 })();
 </script>
 </body>
